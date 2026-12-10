@@ -1,0 +1,8 @@
+Version 1.0.0
+Changes:
+    * cstring (function)
+    * guard (function)
+    * parse_vault (function)
+    * cstring (function)
+
+====================================================================================================

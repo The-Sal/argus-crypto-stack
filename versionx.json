@@ -1,0 +1,495 @@
+{
+  "symbols_map": {
+    "now_unix_secs": [
+      "d37ba8190d7f3468fa3a747a409dbd8469af466fe9adf3f4e70666c23157cea9",
+      "function"
+    ],
+    "set_err": [
+      "16f5070f3361671f1e03b5ecf0746abfaa670ed2a89840950b799ae997db2ccd",
+      "function"
+    ],
+    "SignCancelAllOrders": [
+      "cf083bdf027e74c4b5a2c3421237f5635bd521dbbe863f4b73fac514dc1dddcd",
+      "function"
+    ],
+    "lighter_wire_form_decodes_to_reported_tx_info": [
+      "02bb266ca8afc4a514a4a625eef5edcac15bc669962a3e8ef89317bd3459016d",
+      "function"
+    ],
+    "form_encode": [
+      "a6c4c0934a2ea13507873e4fed930dd412c5437fa68287af144666980895d9f9",
+      "function"
+    ],
+    "HlActionHash": [
+      "8dbec9ab381023ac89a02190b93cc40b9108fdc2783adcdd60750872102a9b4d",
+      "function"
+    ],
+    "mp_map": [
+      "b82a456f93680936df6909bfc414ea9972fe2bbc58129f4b6fca5a09b511f8a4",
+      "function"
+    ],
+    "HlClient": [
+      "21ab87131ef5a22fd4f8e328a6ff75647f27aa2b85162127621f89f92b57a990",
+      "struct"
+    ],
+    "parse_vault": [
+      "662556544560649f210fa3ddcbcc9dbc44cba346adea4892981e5af553e5636e",
+      "function"
+    ],
+    "opt_cstring": [
+      "2c6c4bdec3eeddc3a65fb1cb0c201102ee50a9b705a9d8150d5755e41012aca2",
+      "function"
+    ],
+    "CreateOrderArgs": [
+      "ac1e7db98e67e5732109c84492f52344133bcdb662d518c4088da2cc40c8e57b",
+      "struct"
+    ],
+    "Case": [
+      "b7235c62b3a66cffb776aebd8ae24cfeb3003fdbe289a59a09d354a81a7d79a3",
+      "struct"
+    ],
+    "agent_struct_hash": [
+      "e518bab92eacb77567c7491d60a42b9acb2230ef68d18058c0816ac18fb609df",
+      "function"
+    ],
+    "get_client": [
+      "5572d10f4bdbf4f45d61becb45e809d7fe89fc2e1a775a1e53de18ca47de4363",
+      "function"
+    ],
+    "AccountApiKeys": [
+      "28a386e55ec15912e0d695715dab35ef91f7eba0505cf250be18d491469220b8",
+      "struct"
+    ],
+    "GenerateAPIKey": [
+      "69e75c2f9b0d6a3b605931e90dc2255f363c9fbf801f8e9173bf053cffdbfd6f",
+      "function"
+    ],
+    "load_cases": [
+      "99f2fcc583ba78da74e0766f0eb79d17647233b5d27d1eca9e0cb3c493887d9d",
+      "function"
+    ],
+    "mp_array": [
+      "874b49c7386aa03d83e724c4576c38f50879a011ec74e1bac9c08e5a4a8c5f09",
+      "function"
+    ],
+    "cstring": [
+      "c86ccbbee08436edf370a48bdd20f3855ea0533313d50fda26a8c27642cc4858",
+      "function"
+    ],
+    "client_not_created": [
+      "f8451cd24e5c32a41f145e6268f342005658d6d4323c4c19d3377c5ac0e56d51",
+      "function"
+    ],
+    "Transport::new": [
+      "2c21fb5211a3b79ca95401bc62016612b00cc6d25364dbf67a2dec74c758db72",
+      "method"
+    ],
+    "ResultCode": [
+      "4f631ed05395ba3786e6914204ea89ada8919154ccdbcdd4efd2f72a34345ac4",
+      "struct"
+    ],
+    "domain_separator": [
+      "8237fb94d3afed13fdc20f1fc1e3c261dd36daa38b356e48bdd48cd21ccf7046",
+      "function"
+    ],
+    "Req": [
+      "fd19018a2c2dc08d0aeebb4f6d4056cfb08228fa04a95c8ac071f3a086b37ef7",
+      "struct"
+    ],
+    "HlClient::build_body": [
+      "c72980cbb149f6d4079b134e654889382426658dac92627bc21eb2167fd8e589",
+      "method"
+    ],
+    "HttpOut": [
+      "ce75dff7b8a30da8c4dcc1114d529440285d67886970ce18760380a7d9e7c8bf",
+      "struct"
+    ],
+    "to_prim": [
+      "34c8a285d2d176cd1ff631b6b23fbe9396a2fed76f0a79d8f973eeb6a87deb0e",
+      "function"
+    ],
+    "hl_reuses_one_keepalive_connection": [
+      "4dd2d2cb391e15fff3b8936d6d1d047dc74caa8dd4765330dab765eaeaf85a51",
+      "function"
+    ],
+    "parse_form": [
+      "d525676b980cbc9f702b2d4388e30c51446b1b464a36c927c76ad73bdf9b613e",
+      "function"
+    ],
+    "Outcome::into_ffi": [
+      "5b95e384ab97766b95351efc3afed87ca670e0a812c69c12b61c9934c316f8ef",
+      "method"
+    ],
+    "Free": [
+      "3fecc22ad029db27ceb43ceff2568b3fffeb55036f5c5d5a02925385772145fb",
+      "function"
+    ],
+    "lighter_rejects_unsendable_calls_locally": [
+      "47deea5c40b7ff7af363ceb4c07d585fdd420f9058ff84dd5edce500cdb7b053",
+      "function"
+    ],
+    "Outcome::failed": [
+      "c06c2d2c27ed28b986d64eaa0450d51ec8321115ea606ae0aa1a3b63c81d25b6",
+      "method"
+    ],
+    "json_str": [
+      "70f598c644e76cdf17740abf11a8179041f47374ced980ccd1206df6d2fc9d41",
+      "function"
+    ],
+    "err_response": [
+      "da6b4ce0c6605ec55c57104e37fa2c74ca70afe9b2ff32e231d7333270e8194b",
+      "function"
+    ],
+    "hl_request_body_matches_python_path": [
+      "2db084f1fe6bc9ae0f68d94f5935bfd2efb01c42123fb6c05d235e44f3f6dd6a",
+      "function"
+    ],
+    "hl_c_abi_roundtrip": [
+      "78161434abcde5d9e7cc9e5289340b971d9dda09a82ab7f6983e541565baf80e",
+      "function"
+    ],
+    "UreqClient::new": [
+      "56873c58dc06302f65cdff8c93fbbb0cc59cc863fc8ceffb0a7f8131d381afad",
+      "method"
+    ],
+    "SignUpdateLeverage": [
+      "742bc1e668477dda2c1ecd37f88349bb399e340dcca38d61282a70779ad65a02",
+      "function"
+    ],
+    "finish": [
+      "91b370763abe1c9d7e164a50fed08291b303f3b760ebc3e9d5adb22fa20ec671",
+      "function"
+    ],
+    "StrOrErr": [
+      "2c5c702ca05b5932760071d85dc333c34567a6a2a0e4b64e96abfc7440d08b39",
+      "struct"
+    ],
+    "ApiKeyEntry": [
+      "00de17da6438e6c4be152ba43f89e29ac3076fe4167f2178f88b2f7538461c10",
+      "struct"
+    ],
+    "create_order": [
+      "b20993e77ab57a9da80e11273eb7352527f9649b1c49ac107db587c1c2a7592b",
+      "function"
+    ],
+    "drain": [
+      "10bdc7c4c3323ca92aacd006b825b0b8fc854a8bb031355de8985ee03cecd050",
+      "function"
+    ],
+    "CreateClient": [
+      "44b27d7c7e16614e954a9d1e7ef83c106fb5c8b4a077f90df49636b5fccc7acd",
+      "function"
+    ],
+    "hl_surfaces_http_status_retry_after_and_transport_failure": [
+      "2c6ab0f3c2a4a6a49d423b80de1798f38b1ddfba9907dcfd3f429e8a865f9ec9",
+      "function"
+    ],
+    "lighter_429_unknown_fate_and_keepalive": [
+      "fd4ac15127e76363aae4ef20a0194e0b9a4c9464978bb70b4749abf43f64a012",
+      "function"
+    ],
+    "create_client": [
+      "c2157c06c7c141103320d500ab6d97fb5bab6460d80d7a4ccead095d9a88840b",
+      "function"
+    ],
+    "ok_response": [
+      "a73d10d1d172b5493dc58f8d7fcf65b08a1ddaa5b3be99aba8ce1b8117307bb3",
+      "function"
+    ],
+    "SignCancelOrder": [
+      "add98f87318f179e254dfe1c8cc0ed7a657e33f71704f64fd1646f9cdbea9da3",
+      "function"
+    ],
+    "mock": [
+      "d79298c3f5586727af5b87c55e8a5abf633faabe2979fa1b66791b1345330a51",
+      "function"
+    ],
+    "pubkey_derivation_matches_go": [
+      "fc414bb9dc8728e04c891c90a7386a5182dbefe6075cac41f22d63f97a5d92e5",
+      "function"
+    ],
+    "Registry": [
+      "d912c3e088adb622caf92e17fdd5659fafc740b87bed619812c8bdfd2f8ad94d",
+      "struct"
+    ],
+    "take": [
+      "de4a13638e598c623fa9728d953ad16945482af0fe778be0e35f0afc7f7815a0",
+      "function"
+    ],
+    "mp_uint": [
+      "1d8fb9f33d87215403e650ba934fcc4eb5e5ce19da66e4a5619d6f144a2e1c2e",
+      "function"
+    ],
+    "OneShotResponse": [
+      "a5d9963d5706ff7ad85b6a392b5fa29329c8cc1c0d9c73c39ab00f113ef3f02d",
+      "struct"
+    ],
+    "sign_eip712_digest": [
+      "7d03e8986f97c43a409035bbbed8f4bc5878aa7ee5300b8e780f71fdabf1764b",
+      "function"
+    ],
+    "HlOrderPrim": [
+      "ea81f0c3a93dec325db77704654a8bb381f9722a0e1e668a5c9039c3fc89ee2c",
+      "struct"
+    ],
+    "HlClient::place_orders": [
+      "4867069250dcd3e0a965537b650c4f31eb6eefd622fec4414a71171725eeb417",
+      "method"
+    ],
+    "UreqClient::get_next_nonce": [
+      "817df07b2a3ad6e5853ac2e515586611141430ba1cef59a80a371e5a1d1ea1b7",
+      "method"
+    ],
+    "lighter_one_shot_signs_the_same_tx_as_sign_create_order": [
+      "f201fbb3b0241174d6d78bfa08b8a790d680c708b4df7a980bc1c91ad3d088e5",
+      "function"
+    ],
+    "Transport::shared": [
+      "ac3f7b824ce8bcdb504a3eeb6ce28dec7ef39021b8bc512ac08d21333ab36709",
+      "method"
+    ],
+    "HlPlaceOrders": [
+      "0e88c202c22f15cc28b3310b8babefb0767f99e2d7535dd11e00c7a751b91777",
+      "function"
+    ],
+    "mp_bool": [
+      "453dce0137a2d44701ee909e75abd9694dba27b198a3a96ec3bf045fb9c6c30c",
+      "function"
+    ],
+    "HlPlaceOrder": [
+      "de1825c1fd367a32a7bbe1ede76b0aded76fd650c64193046f8eae9d0f3804b7",
+      "function"
+    ],
+    "UreqClient::get_api_key": [
+      "651501b13c0cf6b0f9eb09a2ff54fef880fd5feb8ebc07e0b5c49fd64d07f220",
+      "method"
+    ],
+    "err_sig": [
+      "2560a278302f1b4e75698f7a8c9c510b512f708f7bcba1ae873da9e55433ecaf",
+      "function"
+    ],
+    "serve": [
+      "0653b415341481899afcdf9d85d405fd021f0cf0ff706d3e40b9b70a23509380",
+      "function"
+    ],
+    "lighter_set_transport_validates_and_replaces": [
+      "ad2a11f224d9f0d1617d51d455812a38722c049cc5e97aa8923ad54a9fb76ba6",
+      "function"
+    ],
+    "LighterCreateOrder": [
+      "07f11e258de4e28f48f3fd78fd369e5a6ba4c2b1e754c94b4ff5afa5c72ffa71",
+      "function"
+    ],
+    "action_slice": [
+      "59ebcab04604ae0163fe75690c9883ebd3a6f9c2b53832de4f9c289f321fe822",
+      "function"
+    ],
+    "CheckClient": [
+      "547eaf34a7580283bb713a68bc2a467f7c95d659bde8de5718e88650aa685b28",
+      "function"
+    ],
+    "read_opt": [
+      "fdcbbbc1dd840aca6401f2c5a81bb7b88724f9f306452b4383d36cc4397b2c77",
+      "function"
+    ],
+    "create": [
+      "dcf91d8fb6db58a9e9b8534707e7be9eacb9a9fced8170427f4615387f131862",
+      "function"
+    ],
+    "SignedTxResponse": [
+      "d70cbb44f6ac34f07387790436d91593339cbec97d89de58899b54d42006917a",
+      "struct"
+    ],
+    "form_encode_matches_python_quote_plus": [
+      "44acde9735e351be850c3856d2ed8f57d758fab04988bb3fff270ee7c725e060",
+      "function"
+    ],
+    "action_preimage": [
+      "b988c14d0f60db8b4cef388c83b15a87ece8d58124167c1eacf50fdfd567fded",
+      "function"
+    ],
+    "net": [
+      "530a691aba0d98438d5bdccd8bb9b35ecd56839ce4dbe1966a81ef5f193678e2",
+      "function"
+    ],
+    "Mock": [
+      "437b7e62995a78b26906db150327b02f345f5b28461eeebc65f072f370d2a640",
+      "struct"
+    ],
+    "HlClient::new": [
+      "efcd12508aab7ab333ca45bb22248792bab2a39791d8d1c1baec41823f31e5e0",
+      "method"
+    ],
+    "transport_for": [
+      "213811ac1e313bd320bc1da3dd34f980f60745b0e84a00d6348670d9d96b9f06",
+      "function"
+    ],
+    "Mock::count": [
+      "c49670065599bfcc510110044fbd0dda96fe6799fe0e7d7cfbe5fcb053886063",
+      "method"
+    ],
+    "OrderPrim": [
+      "784d8ec3d6956390aa0b0b8507b69f0b03d066f4e8574d4c509876faba0f9c17",
+      "struct"
+    ],
+    "sign_create_order_core": [
+      "9de7e2c5367ce03089008830043fbb85b4ce4fde3cfc7d5df972a57abe519424",
+      "function"
+    ],
+    "SignCreateOrder": [
+      "b1a9c4f7c837ec2f3d767383bd0f147970dce8a9033af5abfb59115ac96ee55a",
+      "function"
+    ],
+    "registry": [
+      "fb52c70d9af606ce95766dcf5560aa08baa05ea6e658c05c59333c14d2e62eff",
+      "function"
+    ],
+    "encode_orders_msgpack": [
+      "8c37ce2ec80b2d7adcb04b4c42dc6446f1982370401a32cbc80323175d293bb1",
+      "function"
+    ],
+    "random_signature_verifies": [
+      "5bbf5ea7648b1903411f3ba11b38e2f6494d7d441903ecff6de8eba9f8ca3b08",
+      "function"
+    ],
+    "guard": [
+      "8b22525966c3e9bbe1572046b7edeb768120b2f0ddcf261538cfb326c12e6d17",
+      "function"
+    ],
+    "Entry": [
+      "6d51efe30344a4c76d4a1dc1b0771f939adf3d37aef0a47b9bfec120fe80a68a",
+      "struct"
+    ],
+    "form_decode": [
+      "490eb47d4bc1dc3de06d3ee05d514eb7bed447560d1aaf26de0516de0ea6e2e1",
+      "function"
+    ],
+    "prims": [
+      "fbe9b94558f2e763f44493d929987ffd2aa1ba75eb876ba3b02ba0a275bc39e9",
+      "function"
+    ],
+    "eip712_hash": [
+      "1af9fa76193ede4582a01357a6a9a5ee086126fe29d1b646e3567ce1c46671f4",
+      "function"
+    ],
+    "Transport::post": [
+      "d385f86fdba5938402a803a8bc232f0a7df0142d79df45389a1054b504778068",
+      "method"
+    ],
+    "keccak256": [
+      "6f2846030c88af37bb70c2597516b197fa9daa22d103794e73a2248cf383a0f3",
+      "function"
+    ],
+    "read_cstr": [
+      "2b979b4ea4cdcbbce576279e6dbd963c5e66857bd2cd470031a64ecd90854dba",
+      "function"
+    ],
+    "ApiKeyResponse": [
+      "30b2db6a98db27121e818668197696b7e1c1825ffa076be56db5cae0032e4106",
+      "struct"
+    ],
+    "HlClientNew": [
+      "b2f9922cea60bf2e118435585f81e044cfea1467f2d636ceca239f6870263331",
+      "function"
+    ],
+    "parse_private_key": [
+      "de014eeaa6e7a69c2d912b152f9fb57b314d32d944305614c1ee2f8c304f2978",
+      "function"
+    ],
+    "now_unix_millis": [
+      "a00b5a6319508a68f45d6f739a1a744435cf9dbd00021dc2470d0cafe8da103f",
+      "function"
+    ],
+    "validate": [
+      "6381f2a566edfa6c4e991ce9e6c4e4a6685fdcb15805c3458b7a88fa86f2f6c0",
+      "function"
+    ],
+    "transports": [
+      "24f46f16f3763bcb7f207710cebd1ea2558078a02c2127517813629cdba71403",
+      "function"
+    ],
+    "UreqClient": [
+      "c320f0abcde6b553709b795ca3f74ec06994c169938e7d5ff1c1b7f632a11f98",
+      "struct"
+    ],
+    "new_lighter_client": [
+      "6b739d64bbfd585dc0889263afb882dec329ca3ba7b384a56bd36ab1f02b8188",
+      "function"
+    ],
+    "sign_opts": [
+      "9e26a102db383e84a8e708cea39001ebefc6e4e4ebbac010311d74899c651840",
+      "function"
+    ],
+    "CreateAuthToken": [
+      "ebab98b8cf7cadb7a0f6fc5ba9fc7106556feebe41d013675608a4d563337e2d",
+      "function"
+    ],
+    "hl_msgpack_matches_python_packer": [
+      "2416cdf38716f061b942efd8f4ed183dd23d0ee059b5b2c983c08317c700056c",
+      "function"
+    ],
+    "HlClientFree": [
+      "22edd43e3f3363a1c60ec0a0099285ebf2598fcdb26127ca0aa948fa8acd5145",
+      "function"
+    ],
+    "Transport": [
+      "cc1adad31e5fe74b338fda9af3ee372db285bce276d53f1dc425121b7b503a10",
+      "struct"
+    ],
+    "mp_str": [
+      "0bf02e9752dcafb70d6f86bb6be7afa35cb4a9959c84514f522df663d9761a8e",
+      "function"
+    ],
+    "Signature": [
+      "9b78ed4fc1bb64bd8e37488532b6d906a5d3d0f39851ca033f8806d780eb6647",
+      "struct"
+    ],
+    "sign_digest": [
+      "84385a3686a07ca8952b962c6d0ef3d0f0ad2b3515ab303876aaf4125b4edb1c",
+      "function"
+    ],
+    "HlSignAction": [
+      "77e1fc622a066ffc29a9fb520d73d5468b5ec2e7a413221f75483c827a1c673c",
+      "function"
+    ],
+    "hl_rejects_bad_input_without_sending": [
+      "a827fe19496968fbf2a44857ffcd1921c42a5fe55591e58570466271e2cfc86d",
+      "function"
+    ],
+    "deterministic_signature_matches_go": [
+      "18d1390c86b25067250bdd062aecd6694f941a519cb99bc2c2c29e9978dda376",
+      "function"
+    ],
+    "Mock::last": [
+      "a8a4708d5c7b4a0c07d9cd7beadde7b53340859533f3a6c830d7a276f94e5bc0",
+      "method"
+    ],
+    "LighterSetTransport": [
+      "e3796a3d4ce248c1b0949f122b003a98fbb238f1674abf12d1774575432c5d33",
+      "function"
+    ],
+    "NextNonce": [
+      "2d0b4cf236f431a33a4d7eadde70557737d79b67873da1c2a870eba04c619309",
+      "struct"
+    ],
+    "HlSig": [
+      "e2363e7cea2109a48323a85150377b1afda27e297e1a84154e393cd967e57ab9",
+      "struct"
+    ],
+    "create_order_matches_go_vector": [
+      "032e00dc94e3c629d672ecd98fd0b63a6072d2d8fbb249ba56c0975ba1797a59",
+      "function"
+    ],
+    "u256_from_u64": [
+      "ff3ee546ee4d10e38ff323ef9f2a6cd8735a6192d5e1d5114840eb9056570250",
+      "function"
+    ],
+    "UreqClient::get_json": [
+      "cce4ea97cef832cf63d0eb166e43f0a6ec5708148cdb5461295f377fcd5e4388",
+      "method"
+    ]
+  },
+  "major_version": 1,
+  "minor_version": 0,
+  "patch_version": 0
+}
